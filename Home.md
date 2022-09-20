@@ -8,4 +8,4 @@ testing ABC.
 - note 1
 - note 2
 
-[New Page](New Page)
+[New Page](https://github.com/innov8tif-kenwei/testing-repo/wiki/New-Page)
